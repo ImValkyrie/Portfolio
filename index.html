@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Personal portfolio of Ellen Årsandøy, front-end developer."
+    />
+    <title>Ellen Årsandøy | Front-end developer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <script src="./js/main.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <a href="#home" class="logo">Ellen Årsandøy</a>
+
+      <nav class="navigation" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-content">
+          <p class="hero-intro">Hello, I'm Ellen</p>
+
+          <h1>Learning. Creating. Growing.</h1>
+
+          <p class="hero-tagline">
+            Curious about the how. Inspired by the why.
+          </p>
+
+          <p class="hero-description">
+            I'm a front-end development student based in Northern Norway who
+            enjoys turning ideas into websites and figuring out how things work.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">Explore my work</a>
+            <a href="#contact" class="btn btn-secondary">Contact me</a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img
+            src="./assets/images/avatar.png"
+            alt="Illustration of Ellen working on a laptop"
+          />
+        </div>
+      </section>
+
+      <section id="projects" class="projects">
+        <div class="section-heading">
+          <h2>Selected Projects</h2>
+          <p>
+            A selection of projects from my front-end development studies at
+            Noroff.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <img
+              src="./assets/images/rainydays.webp"
+              alt="Screenshot of the Rainy Days online store"
+              class="project-image"
+            />
+
+            <div class="project-content">
+              <h3>Rainy Days - HTML &amp; CSS</h3>
+
+              <p class="project-description">
+                My first online store, where I focused on responsive layouts and
+                putting my HTML and CSS skills into practice.
+              </p>
+
+              <div class="project-links">
+                <a href="#" target="_blank" rel="noopener noreferrer">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  GitHub
+                </a>
+                <a href="#" target="_blank" rel="noopener noreferrer">
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square"
+                    aria-hidden="true"
+                  ></i>
+                  Live site
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img
+              src="./assets/images/rainydays-js.webp"
+              alt="Screenshot of the Rainy Days online store"
+              class="project-image"
+            />
+
+            <div class="project-content">
+              <h3>Rainy Days - API &amp; JavaScript</h3>
+
+              <p class="project-description">
+                I revisited Rainy Days to make the store more functional using
+                JavaScript, working with API data, cart functionality and
+                checkout.
+              </p>
+
+              <div class="project-links">
+                <a href="#" target="_blank" rel="noopener noreferrer">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  GitHub
+                </a>
+                <a href="#" target="_blank" rel="noopener noreferrer">
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square"
+                    aria-hidden="true"
+                  ></i>
+                  Live site
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img
+              src="./assets/images/community-science-museum.webp"
+              alt="Screenshot of the Community Science Museum"
+              class="project-image"
+            />
+
+            <div class="project-content">
+              <h3>Community Science Museum</h3>
+
+              <p class="project-description">
+                A collaborative project with my classmate Kristine, where we
+                designed and developed a responsive website for a science
+                museum.
+              </p>
+
+              <div class="project-links">
+                <a href="#" target="_blank" rel="noopener noreferrer">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  GitHub
+                </a>
+                <a href="#" target="_blank" rel="noopener noreferrer">
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square"
+                    aria-hidden="true"
+                  ></i>
+                  Live site
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="about">
+        <div class="section-heading">
+          <h2>About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-content">
+            <p>
+              I've always found coding interesting and enjoyed understanding how
+              things work. Since I also like seeing the visual results of what I
+              create, I decided to give front-end development a try. I started
+              studying part-time at Noroff in January 2025, and although it
+              wasn't always easy in the beginning, I've grown to enjoy both
+              design and coding.
+            </p>
+
+            <p>
+              One of my favourite things about coding is that satisfying feeling
+              when I finally solve a problem. Being stuck can be frustrating,
+              but figuring out what went wrong and how to fix it makes it
+              worthwhile.
+            </p>
+
+            <p>
+              When I'm not coding, you'll usually find me gaming, reading a good
+              book or spending time with the people closest to me. I'm looking
+              forward to seeing where front-end development takes me and
+              hopefully turning something I enjoy into a career.
+            </p>
+          </div>
+
+          <div class="about-education">
+            <h3>Education</h3>
+            <h4>Noroff</h4>
+            <p>Front-end development</p>
+            <p>January 2025 - Present</p>
+            <p>Part-time studies</p>
+
+            <div class="document-links">
+              <a
+                href="./assets/documents/cv.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-regular fa-file-pdf" aria-hidden="true"></i>
+                View my CV</a
+              >
+
+              <a
+                href="./assets/documents/cover-letter.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-regular fa-file-lines" aria-hidden="true"></i>
+                View my cover letter</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="skills">
+        <div class="section-heading">
+          <h2>Technical Skills</h2>
+          <p>
+            Technologies and tools I've been learning and working with
+            throughout my studies.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <i class="fa-solid fa-code" aria-hidden="true"></i>
+            <h3>Development</h3>
+
+            <ul class="skill-list">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>REST APIs</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <i class="fa-solid fa-palette" aria-hidden="true"></i>
+            <h3>Design</h3>
+
+            <ul class="skill-list">
+              <li>Figma</li>
+              <li>Responsive design</li>
+              <li>UI/UX design</li>
+              <li>Accessibility</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <i class="fa-solid fa-wrench" aria-hidden="true"></i>
+            <h3>Tools</h3>
+
+            <ul class="skill-list">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>GitHub Desktop</li>
+              <li>VS Code</li>
+              <li>Browser DevTools</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="contact">
+        <div class="contact-content">
+          <h2>Let's Connect</h2>
+
+          <p class="contact-description">
+            I'm always happy to connect, whether it's about front-end
+            development, new opportunities or simply sharing ideas.
+          </p>
+
+          <div class="contact-links">
+            <a href="mailto:bitte_1992@hotmail.com" class="btn btn-primary">
+              <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+              Email me
+            </a>
+
+            <a
+              href="https://github.com/imvalkyrie"
+              class="btn btn-secondary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
+              GitHub</a
+            >
+          </div>
+
+          <p class="contact-location">
+            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+            Northern Norway
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-content">
+        <p>&copy; 2026 Ellen Årsandøy</p>
+        <p>Designed and developed by me.</p>
+      </div>
+
+      <a href="#home" class="back-to-top">
+        Back to top
+        <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+      </a>
+    </footer>
+  </body>
+</html>
