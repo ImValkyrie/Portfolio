@@ -207,7 +207,7 @@
 
     .project-image {
         width: 100%;
-        aspect-ratio: 16 / 10;
+        aspect-ratio: 16 / 9;
         object-fit: cover;
         background-color: var(--color-background);
     }
