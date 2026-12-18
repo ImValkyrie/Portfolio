@@ -26,7 +26,17 @@
     <header class="header">
       <a href="#home" class="logo">Ellen Årsandøy</a>
 
-      <nav class="navigation" aria-label="Main navigation">
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="main-navigation"
+      >
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+
+      <nav id="main-navigation" class="navigation" aria-label="Main-navigation">
         <ul class="nav-list">
           <li><a href="#home">Home</a></li>
           <li><a href="#projects">Projects</a></li>

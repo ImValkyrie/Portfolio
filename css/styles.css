@@ -53,6 +53,10 @@
         margin: 0 auto;
     }
 
+    .menu-toggle {
+        display: none;
+    }
+
     .logo {
         font-family: var(--font-heading);
         font-size: 1.5rem;
@@ -434,3 +438,100 @@
     .back-to-top:hover {
         text-decoration: underline;
     }
+
+    /* Tablet */
+    @media (max-width: 900px) {
+        .projects-grid {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+        }
+
+        .about-grid {
+            grid-template-columns: 3fr 2fr;
+            gap: 32px;
+        }
+
+        .hero,
+        .projects,
+        .about,
+        .skills,
+        .contact {
+            padding: 60px 5%;
+        }
+    }
+    
+    /* Responsive styles */
+
+    @media (max-width: 768px) {
+        .hero {
+            grid-template-columns: 1fr;
+            gap: 32px;
+            padding: 40px 5%;
+        }
+
+        .menu-toggle {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: transparent;
+            border: none;
+            color: var(--color-accent);
+            font-size: 1.5rem;
+            padding: 12px;
+            cursor: pointer;
+        }
+
+        .navigation {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            background-color: var(--color-surface);
+            padding: 24px 5%;
+            z-index: 100;
+        }
+
+        .nav-list {
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .navigation.is-open {
+            display: block;
+        }
+
+        .header {
+            position: relative;
+        }
+
+        .projects-grid {
+            grid-template-columns: 1fr;
+            gap: 24px;
+        }
+
+        .about-grid,
+        .skills-grid {
+            grid-template-columns: 1fr;
+            gap: 24px;
+        }
+
+        .projects,
+        .about,
+        .skills,
+        .contact {
+            padding: 40px 5%;
+        }
+
+        .contact-content {
+            padding: 32px 24px;
+        }
+
+        .footer {
+            flex-direction: column;
+            text-align: center;
+            gap: 16px;
+        }
+
+    }
+
