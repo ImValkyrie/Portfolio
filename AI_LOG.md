@@ -3,7 +3,7 @@
 ### **Tool used:** ChatGPT
 **Date:** 14-19 December 2026
 
-**Purpose:** Assistance in Front-end development, responsive layouts, HTML structure, CSS styling and JavaScript functionality.
+**Purpose:** Assistance in front-end development, responsive layouts, HTML structure, CSS styling and JavaScript functionality.
 
 **Outcome:** I used explanations and code examples provided by ChatGPT as references when writing my own code. I adapted the examples to fit my portfolio and tested the implementation throughout the development process.
 
@@ -13,7 +13,7 @@
 
 **Purpose:** Exploring colour palettes, typography, layout ideas and visual consistency for my portfolio.
 
-**Outcome:** I received design suggestions and explored different visual options before deciding on the final colour palette, typography and overall styles. ChatGPT was also used to generate the personal avatar illustration displayed on my portfolio, based on my preferences and feedback.
+**Outcome:** I received design suggestions and explored different visual options before deciding on the final colour palette, typography and overall style. ChatGPT was also used to generate the personal avatar illustration displayed on my portfolio, based on my preferences and feedback.
 
 ## Project Improvements
 ### **Tool used:** ChatGPT
@@ -41,7 +41,7 @@
 
 ## Reflection Report
 ### **Tool used:** ChatGPT
-**Date:** 19 December 2026
+**Date:** 19 - 20 December 2026
 
 **Purpose:** Assistance with structuring and expressing my reflections in English.
 
@@ -49,8 +49,16 @@
 
 ## Project Planning and Organisation
 ### **Tool used:** ChatGPT
-**Date:** 14-19 December 2026
+**Date:** 14-20 December 2026
 
 **Purpose:** Support with organisation and progress tracking.
 
 **Outcome:** I used ChatGPT as an organisational tool to keep track of assignment requirements, completed tasks and remaining work.
+
+## Presentation Preparation
+### **Tool used:** ChatGPT
+**Date:** 19-20 December 2026
+
+**Purpose:** Assistance with presentation planning, English wording and recording setup.
+
+**Outcome:** I used ChatGPT for organisational advice, wording suggestions, language review and technical guidance with OBS Studio and video editing. I recorded and edited the presentation myself.
